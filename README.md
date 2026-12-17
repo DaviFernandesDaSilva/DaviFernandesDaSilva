@@ -29,13 +29,6 @@
     <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" />
 </a>
 
-<h2 align="left" style="color: #9C27B0;">Trophies:</h2>
-<p align="left">
-    <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="https://github-profile-trophy.vercel.app/?username=DaviFernandesDaSilva&theme=monokai" alt="davipbr15" />
-    </a>
-</p>
-
 <div>
     <h2 align="left" style="color: #43A047;"> 📈 Some of my stats:</h2>
     <div align="center">
