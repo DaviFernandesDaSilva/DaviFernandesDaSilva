@@ -1,0 +1,1 @@
+{"dependencies":{"sharp":"0.34.5","simple-icons":"15.17.0","subset-font":"2.3.0"},"engines":{"node":">=22"},"name":"davi-github-profile","private":true,"scripts":{"build":"node profile/fetch.mjs && node profile/render.mjs","fetch":"node profile/fetch.mjs","render":"node profile/render.mjs"},"type":"module","version":"1.0.0"}

@@ -1,49 +1,93 @@
-<h1 align="center" style="color: #FF5733;">Hi there 👋, I'm Davi Fernandes</h1>
-<h3 align="center" style="font-style: italic; color: #333;">A student developer from Brazil with a passion for learning</h3>
-
-<h1 style="color: #4CAF50;">About me:</h1>
-<p style="font-size: 1.2em;">I'm a passionate web developer just starting my long journey with Javascript and Python stacks.</p>
-<p style="font-size: 1.2em;">I'm diving into web development, learning automation, web scraping, and creating Discord bots.</p>
-
-<p align="left">
-    <img src="https://komarev.com/ghpvc/?username=DaviFernandesDaSilva&label=Profile%20views&color=3e4041&style=flat" alt="davipbr15" />
-</p>
-
-<h2 style="color: #1E88E5;">📚 Languages & Tools</h2>
-<p style="font-size: 1.1em;">Python, JavaScript, Java, Node.js, Vue.js, React, HTML, CSS, TailwindCSS.</p>
-    
-<h2 style="color: #FF9800;">🔗 Find me:</h2>
-<a href="https://wa.link/02mvpq" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-<a href="mailto:davipbr90@gmail.com?subject=Hello%20Davi!" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/davii.f/" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://github.com/DaviFernandesDaSilva" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://steamcommunity.com/id/DaviFernandesDaSilva/" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" />
-</a>
-
-<div>
-    <h2 align="left" style="color: #43A047;"> 📈 Some of my stats:</h2>
-    <div align="center">
-        <div>
-            <img src="https://github-readme-stats.vercel.app/api/?username=DaviFernandesDaSilva&show_icons=true&theme=dark" />
-        </div>
-        <div>
-            <img height="195px" width="370px" src="https://github-readme-stats.vercel.app/api/top-langs?username=DaviFernandesDaSilva&show_icons=true&theme=dark&locale=en&layout=compact" alt="davipbr15" />
-        </div>
-        <div>
-            <img src="https://github-readme-streak-stats.herokuapp.com?user=DaviFernandesDaSilva&theme=dark&border_radius=4&locale=pt_BR&date_format=n%2Fj%5B%2FY%5D&card_width=500" alt="GitHub Streak" />
-        </div>
-    </div>
-</div>
-
 <div align="center">
-    <img align="center" width="150px" src="https://images.credly.com/size/340x340/images/73e4a58b-a8ef-41a3-a7db-9183dd269882/image.png" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img alt="DAVI - Software Engineering student building real tools, Russas, Brazil" src="profile/cards/header-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img alt="About, written as a git log" src="profile/cards/about-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img alt="Stack: Rust, Tauri, TypeScript, JavaScript, React, Node.js, Python, PostgreSQL, MongoDB, Svelte, HTML5, CSS3, Git, GitHub Actions, Vercel, Turso" src="profile/cards/stack-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="GitHub stats: commits, pull requests, issues, stars and repos" src="profile/cards/stats-dark.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="Languages by share of code" src="profile/cards/languages-dark.svg" width="49%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img alt="Contribution streak" src="profile/cards/streak-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-title-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-title-light.svg">
+  <img alt="Projects" src="profile/cards/projects-title-dark.svg" width="100%">
+</picture>
+
+<a href="https://github.com/DaviFernandesDaSilva/ClipaAe"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+  <img alt="ClipaAe: Game clip recorder in Rust: replay buffer, GPU encoding, built-in editor. No account, no cloud." src="profile/cards/project-1-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/DaviFernandesDaSilva/vavadaily"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+  <img alt="VavaDaily: Your Valorant daily store without opening the game: skins, night market and balances in a PWA." src="profile/cards/project-2-dark.svg" width="49%">
+</picture></a>
+
+<a href="https://github.com/DaviFernandesDaSilva/pk-garagem"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+  <img alt="PK Auto Center: Service order system for my father's garage: clients, vehicles, PDF orders, built mobile-first." src="profile/cards/project-3-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/DaviFernandesDaSilva/DFEnduranceRadio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+  <img alt="DF Endurance Radio: WEC-style team radio card generator with 2027 WEC and IMSA presets, pt-BR and English." src="profile/cards/project-4-dark.svg" width="49%">
+</picture></a>
+
+<a href="https://instagram.com/davii.f"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
+  <img alt="Instagram" src="profile/cards/link-1-dark.svg" width="23%">
+</picture></a>
+<a href="https://github.com/DaviFernandesDaSilva"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
+  <img alt="GitHub" src="profile/cards/link-2-dark.svg" width="23%">
+</picture></a>
+<a href="https://www.linkedin.com/in/davi-fernandes-220440206"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
+  <img alt="LinkedIn" src="profile/cards/link-3-dark.svg" width="23%">
+</picture></a>
+<a href="mailto:davipbr90@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
+  <img alt="Email" src="profile/cards/link-4-dark.svg" width="23%">
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img alt="git push origin main - Everything up-to-date" src="profile/cards/footer-dark.svg" width="100%">
+</picture>
+
 </div>
