@@ -84,8 +84,6 @@
   <img alt="Email" src="profile/cards/link-4-dark.svg" width="23%">
 </picture></a>
 
-[![Rustyard crew: Deckhand](https://rustyard.store/crew/deckhand.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3ADaviFernandesDaSilva)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
